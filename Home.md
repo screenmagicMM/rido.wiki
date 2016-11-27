@@ -1,0 +1,1 @@
+We have taken this up as an hobby project considering various kind of complex problem solving it would have. We are also intend to use this project as a platform to experiment with new technologies. 
